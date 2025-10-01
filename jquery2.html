@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin:20px;
+        }
+    #box{
+        margin-top: 20px;
+        position: relative;
+        background-color:blue;
+        width: 300px;
+        height:200px;
+
+    }
+</style>
+</head>
+<body>
+    <h1>jQuery Animation Example</h1>
+    <button id="animate-btn">Move the box</button>
+    <div id="box"></div>
+    <script>
+        $(document).ready(function(){
+            $('#animate-btn').click(function() {
+                $('#box').animate({
+                    left: '500px',
+                    opacity: 0.5
+                },1000);
+            });
+        });
+    </script>
+
+</body>
+</html>

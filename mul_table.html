@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table style = "border : 1px  solid black;" id = "mutable">
+    </table>
+    <script>
+        function done()
+        {
+            var r = parseInt(prompt("enter the no. of rows"));
+            var c = parseInt(prompt("enter the no. of cols"));
+            var res;
+            var t = "";
+            for(let i=1;i<r;i++)
+        {
+            for(let j=1;j<c;j++)
+        {
+            t+= "<td>" + i*j+ "</td>";
+        }
+        t += "</tr>";
+        }
+        document.getElementById("multable").innerHTML = t;
+        }
+    </script>
+    
+</body>
+</html>

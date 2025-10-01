@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+<style>
+    h1{
+        text-align: center;
+    }
+    #inc{
+        margin-right: 20px;
+        margin-left:500px;
+    }
+    #dec{
+       
+        margin-right: 20px;
+    }
+    #res{
+      
+        margin-right: 20px;
+    }
+    #value
+    {
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+    <h1>Simple Counter</h1>
+    <div class= "value" id="value">0</div>
+    <br><br>
+    <button id="inc" onclick="Increment()">Increment</button>
+    <button id="dec" onclick="Decrement()">Decrement</button>
+    <button id = "res" onclick = "Reset()">Reset</button>
+    <script>
+        let count=0;
+        function update()
+        {
+            document.getElementById('value').textContent = count;
+        }
+        function Increment()
+        {
+            count++;
+            update();
+        }
+        function Decrement()
+        {
+            count--;
+            update();
+        }
+        function Reset()
+        {
+            count=0;
+            update();
+        }
+
+    </script>
+</body>
+</html>

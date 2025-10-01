@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="alerts()">ALERT</button>
+    <button onclick="prompts()"> PROMPT</button>
+    <button onclick = "confirmed()">CONFIRM</button>
+    <script>
+        function alerts()
+        {
+            window.alert("THIS IS A WARNING PLEASE PROCEED WITH CAUTION");
+        }
+        function prompts()
+        {
+            a = window.prompt("enter a number")
+            window.alert("the entered number :"+a);
+        }
+        function confirmed()
+        {
+            b = window.confirm("Do you want to go ahead?");
+            if(b==1)
+        {
+            window.alert("YOU HAVE SELECTED YES")
+        }
+        else
+        {
+            window.alert("YOU HAVE SELECTED NO");
+        }
+        }
+    </script>
+</body>
+</html>

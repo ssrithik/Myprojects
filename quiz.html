@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+    
+        .quiz-container {
+            width: 50%;
+            margin: 30px auto;
+            background-color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+        }
+    
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+    
+        .questions {
+            margin-bottom: 20px;
+        }
+    
+        .questions p {
+            font-size: 1.2em;
+            color: #444;
+            margin-bottom: 10px;
+        }
+    
+        .questions label {
+            display: block;
+            font-size: 1em;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+    
+        .questions input[type="radio"] {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    
+        button {
+            display: block;
+            width: 100px;
+            padding: 10px;
+            margin: 20px auto;
+            font-size: 1em;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+    
+        button:hover {
+            background-color: #0056b3;
+        }
+    
+        #result {
+            text-align: center;
+            font-size: 1.5em;
+            color: #28a745;
+            margin-top: 20px;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class = "quiz-container">
+   <h1>Simple Quiz</h1>
+   <div class = "quiz">
+    <div id="1stquestion" class = "questions">
+        <p>What is the largest planet in our solar system?</p>
+        <div id = "question1">
+        <label><input type = "radio" name = "qn1" value="A">A)JUPITER</label>
+        <BR>
+        <label><input type = "radio" name = "qn1" value="B">B)SATURN</label>
+        <BR>
+        <label><input type = "radio" name = "qn1" value="C">C)EARTH</label>
+        <BR>
+        <label><input type = "radio" name = "qn1" value="D">D)MARS</label> 
+        </div>
+    </div>
+    <div id="2ndquestion" class = "questions">
+        <p>Who is the first president of India?</p>
+        <div id = "question2">
+        <label><input type = "radio" name = "qn2" value="A">A)Rajendra Prasad</label>
+        <BR>
+        <label><input type = "radio" name = "qn2" value="B">B)Jawaharlal Nehru</label>
+        <BR>
+        <label><input type = "radio" name = "qn2" value="C">C)Narendra Modi</label>
+        <BR>
+        <label><input type = "radio" name = "qn2" value="D">D)Abdul kalam</label> 
+        </div>
+    </div>
+    <div id="3rdquestion" class = "questions">
+        <p>when did india got independence?</p>
+        <div id = "question3">
+        <label><input type = "radio" name = "qn3" value="A">A)1945</label>
+        <BR>
+        <label><input type = "radio" name = "qn3" value="B">B)1949</label>
+        <BR>
+        <label><input type = "radio" name = "qn3" value="C">C)1947</label>
+        <BR>
+        <label><input type = "radio" name = "qn3" value="D">D)1953</label> 
+        </div>
+    </div>
+    <div id="4thquestion" class = "questions">
+        <p>who asked for partition of india?</p>
+        <div id = "question4">
+        <label><input type = "radio" name = "qn4" value="A">A)Mahatma Gandhi</label>
+        <BR>
+        <label><input type = "radio" name = "qn4" value="B">B)Jawaharlal Nehru</label>
+        <BR>
+        <label><input type = "radio" name = "qn4" value="C">C)Sir Cyril Radcliffe</label>
+        <BR>
+        <label><input type = "radio" name = "qn4" value="D">D)Muhammad Ali Jinnah</label> 
+        </div>
+    </div>
+    <br><br>
+    <button onclick = submitquiz()>submit</button>
+    <div id="result"></div>
+     </div>
+    </div>
+    <script>
+        const answers ={
+            qn1: "A",
+            qn2: "A",
+            qn3: "C",
+            qn4: "D"
+        };
+       function submitquiz()
+       {
+        let score= 0;
+        let totalscores = 4;
+        for(let question in answers)
+       {
+        const selected = document.querySelector(`input[name = "${question}"]:checked`);
+        if(selected && selected.value === answers[question])
+       {
+        score++;
+       }
+       }
+       const result1 = document.getElementById("result");
+       result1.textContent = `You scored ${score} out of ${totalscores}`;
+       }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        #centering
+        {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>To-Do List</h1>
+    <div id="centering">
+    <input type = "text" id="task" name="task"></input>
+    <button id="add" onclick="add()">Add</button>
+    <ul id="listitem"></ul>
+</div>
+<script>
+    function add()
+    {
+    const input = document.getElementById("task");
+    const itemtext = input.value.trim();
+    if(itemtext === ""){
+    alert('Please enter an item name')
+    return;
+    }
+    const list = document.getElementById('listitem');
+    const ListItem = document.createElement('li');
+    ListItem.textContent = itemtext;
+    list.appendChild(ListItem);
+    input.value="";
+}
+
+</script>
+</body>
+</html>

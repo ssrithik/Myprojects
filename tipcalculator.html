@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+        #cent{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tip Calculator</h1>
+    <br><br>
+    <div id="cent">
+        <input type="number" id = "calc" value=""></input>
+        <br><br>
+        <input type="number" id = "percent" value=""></input>
+        <br><br>
+        <button id="calculate" onclick="calculate()">Calculate</button>
+        <h6 id="tip"></h6>
+        <h6 id="total"></h6>
+    </div>
+    <script>
+        function calculate()
+        {
+            let input = document.getElementById("calc");
+            let input1 = document.getElementById("percent");
+            const t = parseFloat(input.value.trim());
+            const m = parseFloat(input1.value.trim());
+            const n = (m/100)*t;
+            const y = parseInt(t+n);
+            document.getElementById("tip").textContent = `Tip: ${n.toFixed(2)}`;
+            document.getElementById("total").textContent = `Total: ${y}`;
+        }
+    </script>
+
+</body>
+</html>

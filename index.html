@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            background-color: aqua;
+        }
+        #sugg{
+           height: 50px;
+           width: 400px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Survey form</h1>
+    <form action="action.html">
+    <label for = "name">Name:</label>
+    <br><br>
+    <input type = "text" id = "name " name = "name" required></input>
+    <br><br>
+    <label for = "mail">Email</label>
+    <br><br>
+    <input type="text" id = "mail" name = "mail" required>
+    <br>
+    <br>
+    <label for = "age">Age</label>
+    <br><br>
+    <input type = "age" id = "age" name = "age" required>
+    <br><br>
+    <label for = "option">Which are you going to choose </label>
+    <br><br>
+     <select name = "option" id="option">
+        <option value = "job">Job</option>
+        <option value = "intern">Intern</option>
+        <option value = "implant-training" selected>Implant</option>
+     </select>
+     <br><br>
+     <label for="languages">Languages and Frameworks known</label>
+     <br><br>
+     <input type="checkbox" id="languages" value="">
+     <label>C</label>
+     <br>
+     <input type="checkbox" id="languages" value="">
+     <label>Java</label>
+     <br>
+     <input type="checkbox" id="languages" value="">
+     <label>Html</label>
+     <br>
+     <input type="checkbox" id="languages" value="">
+     <label>CSS</label>
+     <br>
+     <input type="checkbox" id="languages" value="">
+     <label>Javascript</label>
+     <br>
+     <input type="checkbox" id="languages" value="">
+     <label>Python</label>
+     <br> <br>
+     <label>Any suggestions or comments</label>
+     <br><br>
+     <input type="text" id="sugg" name = "suggestions" value="">
+     <br><br>
+     <input type = "submit" name="submit" id="submit">
+    </form>
+</body>
+</html>
